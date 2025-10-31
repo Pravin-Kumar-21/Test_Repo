@@ -1,18 +1,60 @@
-# React + Vite
+# 🍴 Food Recipe App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The **Food Recipe App** helps users explore, search, and discover recipes from around the world.  
+It’s designed to be simple, responsive, and user-friendly — perfect for anyone looking for cooking inspiration!
 
-## React Compiler
+---
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## ✨ Features
 
-Note: This will impact Vite dev & build performances.
+- 🔍 **Search Recipes** by ingredient, name, or cuisine  
+- 📋 **View Recipe Details** — ingredients, instructions, and images  
+- 🧑‍🍳 **Smart Suggestions** based on ingredients you have  
+- ❤️ **Save Favorites** for quick access  
+- 📱 **Responsive Design** for all screen sizes  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🧰 Tech Stack
+
+| Layer                    | Technology                                         |
+| ------------------------ | -------------------------------------------------- |
+| **Frontend**             | React.js, HTML, CSS, JavaScript                    |                                    |
+| **API**                  | [TheMealDB API](https://www.themealdb.com/api.php) |
+| **Hosting**              | Vercel 
+
+---
+
+## ⚙️ Installation
+
+### 1️⃣ Clone the Repository
+```bash
+git clone https://github.com/your-username/food-recipe.git
+cd food-recipe
+npm install
+npm start
+
+
+
+food-recipe/
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── assets/
+│   │   ├── App.jsx
+│   │   └── index.js
+│   ├── package.json
+│   └── .env
+├── backend/ (optional)
+│   ├── manage.py
+│   ├── foodrecipe/
+│   └── requirements.txt
+├── README.md
+└── LICENSE
+
+
+
+npm run dev
